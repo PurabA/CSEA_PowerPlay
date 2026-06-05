@@ -13,7 +13,7 @@ class TestValidator(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         # Locate the instances path
-        cls.workspace_dir = "/Users/purabagarwal/Desktop/Opti PS"
+        cls.workspace_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         cls.inst_path = os.path.join(cls.workspace_dir, "instances", "inst_1")
         cls.instance = InputInstance.load_from_dir(cls.inst_path)
 
