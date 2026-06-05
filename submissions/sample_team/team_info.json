@@ -1,0 +1,14 @@
+{
+  "team_name": "Sample Team",
+  "github_repo": "https://github.com/sample-team/powerplay-solver",
+  "members": [
+    {
+      "name": "Alice Smith",
+      "roll_no": "220101001"
+    },
+    {
+      "name": "Bob Jones",
+      "roll_no": "220101002"
+    }
+  ]
+}
